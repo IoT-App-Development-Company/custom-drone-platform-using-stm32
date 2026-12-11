@@ -206,3 +206,8 @@ The long-term vision is to create a fully open-source UAV platform that combines
 - Commercial product development
 
 The repository is intended to grow over time as new hardware revisions, software features, and mechanical improvements are developed.
+
+Complete case study:
+https://www.adequateinfosoft.com/case-studies/stm32-custom-drone-platform-prototype-development
+
+For any support: https://www.iotappdevelopment.com/
